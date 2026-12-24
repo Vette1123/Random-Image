@@ -1,5 +1,5 @@
 const container = document.querySelector(".container");
-const url = "https://source.unsplash.com/random/";
+const url = "https://picsum.photos/";
 
 const rows = 20;
 
@@ -10,7 +10,7 @@ for (let i = 0; i < rows * 4; i++) {
 }
 
 function getRandomSize() {
-  return `${getRandomNumber()}x${getRandomNumber()}`;
+  return `${getRandomNumber()}/${getRandomNumber()}`;
 }
 
 function getRandomNumber() {
